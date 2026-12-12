@@ -41,7 +41,7 @@ class RdvGoApp extends StatelessWidget {
           backgroundColor: Color(0xFFF8F7FC),
           surfaceTintColor: Colors.transparent,
         ),
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           elevation: 0,
           color: Colors.white,
           shape: RoundedRectangleBorder(
